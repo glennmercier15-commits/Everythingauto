@@ -1,0 +1,8 @@
+{
+  "name": "Everything Auto",
+  "description": "Full service garage for cars and light trucks in Pembroke, ON. Specialist in auto inspection, brake, and transmission work.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

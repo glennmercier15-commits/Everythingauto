@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&family=JetBrains+Mono&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-primary: #dc2626; 
+  --color-brand-dark: #0a0a0a;    
+  --color-brand-surface: #151515; 
+  --color-brand-text: #f5f5f5;    
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-dark text-brand-text antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-white;
+  }
+}
+
+.technical-border {
+  @apply border border-white/10;
+}
+
+.accent-border {
+  @apply border-l-4 border-brand-primary pl-2;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+.service-card-hover {
+  @apply transition-all duration-300 hover:bg-white/10;
+}
